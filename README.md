@@ -49,6 +49,17 @@ A multiplayer social deduction game where AI agents reason with incomplete infor
 [Game Engine](https://github.com/duncanmackinnon/mafia-with-agents/blob/main/src/domain/multiplayerEngine.ts) /
 [Agent Evaluation](https://github.com/duncanmackinnon/mafia-with-agents/blob/main/evals/README.md)
 
+### [MusiCue](https://github.com/duncanmackinnon/musicue)
+
+A music-guessing game built around progressively revealing individual instrument layers. Combines Demucs and PyTorch source separation, sample-aligned Web Audio playback, automated audio processing and server-authoritative game state.
+
+Includes private media delivery, reproducible audio fixtures and cross-browser testing.
+
+[Source](https://github.com/duncanmackinnon/musicue) /
+[Technical Documentation](https://github.com/duncanmackinnon/musicue/blob/main/README.md) /
+[Implementation Plan](https://github.com/duncanmackinnon/musicue/blob/main/PLAN.md)
+
+
 ## Currently Exploring
 
 `Recursive Language Models` `Inference Efficiency` `Model Evaluation` `Agent Behaviour`
