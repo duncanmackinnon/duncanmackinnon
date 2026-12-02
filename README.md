@@ -27,6 +27,7 @@ Started as an attempt to get more out of the AI coding tools I was already payin
 
 An end-to-end job-search workspace with layout-aware document ingestion, evidence-backed résumé analysis, LaTeX generation and application tracking. Built with private storage, database-level access controls and automated testing.
 
+[Case Study](https://www.duncanmackinnon.xyz/studies/resume-analyzer) /
 [Source](https://github.com/duncanmackinnon/vibecheckresume) /
 [Architecture](https://github.com/duncanmackinnon/vibecheckresume/blob/main/docs/ARCHITECTURE.md) /
 [Verification](https://github.com/duncanmackinnon/vibecheckresume/blob/main/docs/VERIFICATION.md)
@@ -35,6 +36,7 @@ An end-to-end job-search workspace with layout-aware document ingestion, evidenc
 
 An exploration of how handwritten notes, lecture recordings and knowledge graphs can work together. Combines BM25 retrieval, timestamped audio citations and prerequisite graphs while preserving the distinction between recorded evidence and AI-generated interpretations.
 
+[Case Study](https://www.duncanmackinnon.xyz/studies/lecture-workspace) /
 [Source](https://github.com/duncanmackinnon/note-kb) /
 [Architecture](https://github.com/duncanmackinnon/note-kb/blob/main/docs/architecture.md) /
 [Evaluation](https://github.com/duncanmackinnon/note-kb/blob/main/docs/evaluation.md)
@@ -45,6 +47,7 @@ A multiplayer social deduction game where AI agents reason with incomplete infor
 
 **200 tactical regression fixtures across 40 scenario families.**
 
+[Case Study](https://www.duncanmackinnon.xyz/studies/nightfall) /
 [Source](https://github.com/duncanmackinnon/mafia-with-agents) /
 [Game Engine](https://github.com/duncanmackinnon/mafia-with-agents/blob/main/src/domain/multiplayerEngine.ts) /
 [Agent Evaluation](https://github.com/duncanmackinnon/mafia-with-agents/blob/main/evals/README.md)
@@ -55,6 +58,7 @@ A music-guessing game built around progressively revealing individual instrument
 
 Includes private media delivery, reproducible audio fixtures and cross-browser testing.
 
+[Case Study](https://www.duncanmackinnon.xyz/studies/musicue) /
 [Source](https://github.com/duncanmackinnon/musicue) /
 [Technical Documentation](https://github.com/duncanmackinnon/musicue/blob/main/README.md) /
 [Implementation Plan](https://github.com/duncanmackinnon/musicue/blob/main/PLAN.md)
