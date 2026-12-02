@@ -18,6 +18,7 @@ Started as an attempt to get more out of the AI coding tools I was already payin
 
 *18-case offline benchmark against an always-strong policy, with identical acceptance rates. Simulated results are not guaranteed live savings.*
 
+[Case Study](https://duncanmackinnon.xyz/studies/orchize) /
 [Source](https://github.com/duncanmackinnon/orchize-core) /
 [Architecture](https://github.com/duncanmackinnon/orchize-core/blob/main/docs/ARCHITECTURE.md) /
 [Benchmark Report](https://github.com/duncanmackinnon/orchize-core/blob/main/docs/benchmarks/outcome-economics.md)
